@@ -1,9 +1,23 @@
 # Haven — Arabic Learning Website
 
-An Arabic educational landing page for the ملاذ learning initiative. The existing site introduces the channel, learning topics, and frequently asked questions. It uses Bootstrap styles and an existing topic-listing template; preserve template attribution and asset licenses.
+**Arabic educational outreach · Bootstrap-based landing page**
 
-## View the website
+A website introducing the Malaz (ملاذ) learning initiative, with a topic-browsing experience, a channel introduction and frequently asked questions.
 
-[View the existing GitHub Pages site](https://boodybo.github.io/Haven/).
+[**Open the existing interactive website →**](https://boodybo.github.io/Haven/)
 
-To inspect the static version locally, open `index.html` in a modern browser and retain the adjacent asset paths. Keep existing source attributions and review third-party licensing before redistribution.
+## What to explore
+
+- Arabic landing page and browsing sections.
+- FAQ and contact layout.
+- Existing Bootstrap 5 topic-listing template adapted for the initiative.
+
+## Run locally
+
+Clone or download this repository and open [`index.html`](index.html) in a modern browser. Keep the source and adjacent asset paths intact.
+
+- [`index.html`](index.html)
+
+## Scope and attribution
+
+This is an adapted website design rather than a custom learning-management system. Retain the original template credit and media licenses. Existing media and third-party licensing should be reviewed before further redistribution.
